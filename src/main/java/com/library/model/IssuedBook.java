@@ -7,6 +7,7 @@ public class IssuedBook {
 	private int id;
     private int bookId;
     private String studentName;
+    private String bookName;
     private Date issueDate;
     private Date returnDate;
     private String status;
@@ -15,10 +16,11 @@ public class IssuedBook {
     	
     }
 
-	public IssuedBook(int bookId, String studentName, Date issueDate, Date returnDate, String status) {
+	public IssuedBook(int bookId, String studentName,String bookName, Date issueDate, Date returnDate, String status) {
 		super();
 		this.bookId = bookId;
 		this.studentName = studentName;
+		this.bookName = bookName;
 		this.issueDate = issueDate;
 		this.returnDate = returnDate;
 		this.status = status;
@@ -46,6 +48,15 @@ public class IssuedBook {
 
 	public void setStudentName(String studentName) {
 		this.studentName = studentName;
+	}
+	
+
+	public String getBookName() {
+		return bookName;
+	}
+
+	public void setBookName(String bookName) {
+		this.bookName = bookName;
 	}
 
 	public Date getIssueDate() {

@@ -35,6 +35,15 @@
     <servlet-name>IssueBookServlet</servlet-name>
     <url-pattern>/IssueBookServlet</url-pattern>
   </servlet-mapping>
+  <servlet>
+    <servlet-name>SearchIssuedBookServlet</servlet-name>
+    <servlet-class>com.library.servlet.SearchIssuedBookServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>SearchIssuedBookServlet</servlet-name>
+    <url-pattern>/SearchIssuedBookServlet</url-pattern>
+</servlet-mapping>
+  
   <welcome-file-list>
   <welcome-file>login.jsp</welcome-file>
     <welcome-file>index.html</welcome-file>

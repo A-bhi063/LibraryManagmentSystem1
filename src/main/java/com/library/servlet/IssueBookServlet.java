@@ -14,8 +14,9 @@ public class IssueBookServlet extends HttpServlet {
 	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 		int bookId = Integer.parseInt(req.getParameter("bookId"));
         String student = req.getParameter("studentName");
+        String bookName = req.getParameter("bookName"); 
         IssueDAO issueDAO = new IssueDAO();
-        if (issueDAO.issueBook(bookId, student)) {
+        if (issueDAO.issueBook(bookId, student, bookName)) {
             resp.sendRedirect("view-books.jsp?msg=issued");
         } else {
             resp.sendRedirect("view-books.jsp?error=issue_failed");

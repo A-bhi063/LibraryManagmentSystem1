@@ -1,6 +1,7 @@
 package com.library.servlet;
 
 import java.io.IOException;
+import java.io.PrintWriter;
 
 import javax.servlet.ServletException;
 import javax.servlet.http.HttpServlet;
@@ -21,10 +22,14 @@ public class RegisterServlet extends HttpServlet{
         user.setUsername(username);
         user.setPassword(password);
         user.setRole("admin");
+        
 
         UserDAO dao = new UserDAO();
         if (dao.register(user)) {
+        	
             resp.sendRedirect("login.jsp?msg=registered");
+            
+            
         } else {
             resp.sendRedirect("register.jsp?error=1");
         }
